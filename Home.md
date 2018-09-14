@@ -6,3 +6,4 @@ Welcome to the tools-i-use wiki!
 [[Productivity|Productivity]]
 
 [[Office Hardware Sounds|Office Hardware Sounds]]
+[[SQL Server Tools|SQL Server Tools]]
