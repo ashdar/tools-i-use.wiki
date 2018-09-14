@@ -1,0 +1,1 @@
+I have used "SQLJobVis", from time to time. This visualizes the jobs across time on a single SQL Server instance.
