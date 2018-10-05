@@ -10,7 +10,7 @@ Pro: It is very flexible. Con: It is very flexible.
 Trello is OK for small things. It feels more restrictive than Jira.
 
 * Microsoft's OneNote
-I have used OneNote since 2003. 
+I have used OneNote since 2003. Of all of the tools in the Microsoft Office Suite, the one I've never been able to give up for very long is OneNote.
 
 * [Wunderlist](https://www.wunderlist.com)
 I used this before switching to Remember The Milk. It's fine, but I don't know what Microsoft intends to do with it.
