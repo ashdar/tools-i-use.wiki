@@ -3,7 +3,6 @@ I use RTM constantly. It is good for simple tasks or very small projects. It ten
 
 * [Jira](https://www.atlassian.com/software/jira)
 As of summer, 2018. I am just getting going with Jira. 
-
 Pro: It is very flexible. Con: It is very flexible.
 
 * [Trello](https://www.trello.com)
