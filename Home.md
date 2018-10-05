@@ -8,3 +8,8 @@ Welcome to the tools-i-use wiki!
 [[Office Hardware|Office Hardware]]
 
 [[SQL Server Tools|SQL Server Tools]]
+
+[[Programming Tools|Programming Tools]]
+
+[[Programming Languages|Programming Languages]]
+
