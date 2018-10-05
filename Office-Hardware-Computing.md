@@ -1,4 +1,3 @@
-# Office Hardware-Computing
 ## A [Dell](https://www.dell.com) Latitude E7450 laptop. 
 This is my main rig, and has been for about a year. I have a docking port that easily connects the laptop to two Dell UltraSharp monitors.
 I was very big on ThinkPads, but i don't feel that the value proposition make sense anymore.
