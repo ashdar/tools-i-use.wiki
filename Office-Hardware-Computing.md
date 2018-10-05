@@ -1,3 +1,4 @@
+# Computers
 * A [Dell](https://www.dell.com) Latitude E7450
 This is my main rig, and has been for about a year. I have a docking port that easily connects the laptop to two Dell UltraSharp monitors.
 I was very big on ThinkPads, but i don't feel that the value proposition make sense anymore.
@@ -14,8 +15,13 @@ This was my main rig for about three years. I am winding it's use down.
 This was my main rig for about three years. I am winding it's use down. It's my "emergency" laptop. 
 
 In my deep, dark past, I've had the following computers:
-* Shuttle desktop with an AMD processor. 
-* Micron PII desktop. I still have the keyboard.
-* Northgate 386/33. I still have the free coffee mug that they sent me with the unit.
-* A few Apple Macintoshes, way back in the 1980s, mainly a Mac Plus that took me through university.
+* A couple of other ThinkPads, my favorite being a 770-ED.
+* A Shuttle desktop with an AMD processor. 
+* A Micron PII desktop. I still have the keyboard.
+* A Northgate 386/33. I still have the free coffee mug that they sent me with the unit.
+* Back in the 1980s, I owned a few Apple Macintoshes, mainly a trust Mac Plus that took me through university.
 
+# Monitors
+* A Dell 1920x1200 LCD
+* An ancient and trusty Dell FP2001 1600x1200 LCD. I bought this LCD new, in 2001 or 2002, and I am still using it over a decade and a half later.
+* Back in the 1990s, I owned CRT monitors from Sony, MAG and Princeton.
