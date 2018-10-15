@@ -1,7 +1,7 @@
 # [Windows 10](https://www.microsoft.com/en-us/windows)
 
 # [debian](https://www.debian.org)
-I used debian on my personal rigs for a couple of years. When I want a linux distro, maybe to add to my car keys, I still reach for this one.
+I used debian (with KDE) on my personal rigs for a couple of years. When I want a linux distro for the USB stick I keep with my car keys, I still reach for debian.
 
 # [ubuntu](https://www.ubuntu.org)
 I used ubuntu on my personal laptop for a year or so.
