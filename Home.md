@@ -19,8 +19,4 @@ This is a curated list of tools that I use or have used. I use some of these thi
 
 [[Programming Languages|Programming Languages]]
 
-
-#Other
-# [Chocolatey](http://www.chocolatey.com)
-Chocolatey is great if you don't have an absolute requirement to set up WSUS.
-
+[[Other|Other]]
