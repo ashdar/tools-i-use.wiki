@@ -2,6 +2,8 @@ Welcome to the tools-i-use wiki!
 
 [[Organizations|Organizations]]
 
+[[Operating Systems|]]
+
 [[Productivity|Productivity]]
 
 [[Office Hardware|Office Hardware]]
