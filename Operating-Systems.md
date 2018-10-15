@@ -9,9 +9,13 @@ I used ubuntu on my personal laptop for a year or so.
 # Ubuntu on Windows
 I have been tinkering with this.
 
+# Solaris
+Once upon a time, I did a lot of work on Solaris on a Sun ELC. Later, I ran linux on my personal rig. 
+
+
 # Google Cloud Shell 
 I tinker with this. It can be handy to be able to ping my home network from outside of the perimeter, and this is cheaper than a VPS.
 
 # [Azure](https://azure.microsoft.com)
-I'm really just starting out with this. I think that this is the future for many, many organizations.
+I'm really just starting out with Azure. I think that this is the future for many, many organizations.
 
