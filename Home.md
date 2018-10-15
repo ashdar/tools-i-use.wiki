@@ -1,5 +1,8 @@
 Welcome to the tools-i-use wiki!
 
+This is a curated list of tools that I use or have used. I use some of these things every day, some I only tinker with and a few were heavily used, at one time but are now just historical footnotes.
+
+
 [[Organizations|Organizations]]
 
 [[Operating Systems|]]
@@ -15,4 +18,9 @@ Welcome to the tools-i-use wiki!
 [[Version Control Systems|Version Control Systems]]
 
 [[Programming Languages|Programming Languages]]
+
+
+##Other
+# Chocolatey
+Chocolatey is great if you don't have an absolute requirement to set up WSUS.
 
