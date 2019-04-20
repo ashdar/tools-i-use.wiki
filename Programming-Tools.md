@@ -9,7 +9,8 @@ I use this mainly for PowerShell programming. I have tinkered with using it for 
 # SQL Server Management Studio (SSMS)
 I've been using SSMS since it was released. Before that, I used "Query Analyzer" and "SQL Enterprise Manager". 
 
-# git. In the past, I've used TFS (on-prem and on-line), subversion, Visual Source Safe and three or four others.
+# git
+In the past, I've used TFS (on-prem and on-line), subversion, Visual Source Safe and three or four others.
 
 # WinMerge
 I've also used KDiff, from back in the days when I ran KDE on one of my main rigs. KDiff has (had?) a Windows port.
