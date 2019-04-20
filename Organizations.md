@@ -2,4 +2,6 @@
 
 The Professional Association for SQL Server is a fabulous resource for anyone who wants to know about running SQL Servers of any sort, for any reason. At a minimum, you can get access to presentations recorded at a PASS Summit. These presentations discuss many of the most useful features of SQL Server and provide useful tips for administrators and developers. There is no cost to join PASS.
 
-My local branch ([PSSUG](https://pssug.org/)) is based in Malvern, PA. I frequently attend the branch (DESSUG) down in Wilmingtown, DE.
+My local branch ([PSSUG](https://pssug.org/)) is based in Malvern, PA. I attend most of the ([SQL Saturdays] (https://sqlsaturday.com/)) run by PSSUG.
+
+I occasionally attend the PASS branch (DESSUG) down in Wilmingtown, DE.
