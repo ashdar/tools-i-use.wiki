@@ -3,14 +3,21 @@
 I run Windows 10 on most of my client computers and so do my clients.
 
 ## [Windows 7](https://www.microsoft.com/en-us/windows)
-I have two remaining VMs with Windows 7. 
-1. This is to support a client that has still runs Windows 7 and will not be upgrading to Windows 10. 
-1. This is for Quicken financial software, which is rumored to not work well with Windows 10. I will be migrating away from Quicken and will be shutting this VM down when that project is completed in 2019.
+I have one remaining VM with Windows 7.  This is to support a client that has still runs Windows 7 and will not be upgrading to Windows 10. This client will be shutting down in 2019. At that time, I can retire this VM.
+
+I retired my second-to-last Windows 7 VM in early 2019. This VM was to support Quicken financial software, which was rumored to not work well with Windows 10. 
 
 ## Debian
-The controller software for the WAP in my home office runs in a virtual machine on Ubuntu.
+# [debian](https://www.debian.org)
+I used debian (I preferred KDE over Gnome) on my personal rigs for a couple of years. When I want a linux distro for the USB stick I keep with my car keys, I still reach for debian.
 
-## Ubuntu on Windows
+The controller software for the WAP in my home office runs in a virtual machine on Debian.
+
+## Ubuntu
+# [ubuntu](https://www.ubuntu.org)
+I used ubuntu on a personal laptop for a year or so. I have a ubuntu VM that I tinker with.
+
+# Ubuntu on Windows
 I have been tinkering with this more than I have been using it for "real work".
 
 # [Azure](https://azure.microsoft.com)
@@ -50,12 +57,6 @@ From 1984 to 1989, I attended Drexel University. DU was a leader in the use of M
 I used various versions of MacOS up until about System 6, when requirements for work took me away from Macs and into Microsoft-based machines from various manufacturers. IIRC, I gave up using Macs for personal use in 1990 or 1991.
 
 FWIW, I fiddled around with [Apple II](https://en.wikipedia.org/wiki/Apple_II_series) computers in the late 1970s and early 1980s. I was too young to have a "day job" with one. I could not tell you the difference between AppleDOS and ProDOS. I only barely remember typing in [AppleSoft BASIC](https://en.wikipedia.org/wiki/Applesoft_BASIC) programs and playing games. (Defender FTW!)
-
-# [debian](https://www.debian.org)
-I used debian (I preferred KDE over Gnome) on my personal rigs for a couple of years. When I want a linux distro for the USB stick I keep with my car keys, I still reach for debian.
-
-# [ubuntu](https://www.ubuntu.org)
-I used ubuntu on a personal laptop for a year or so.
 
 # [Solaris](https://en.wikipedia.org/wiki/Solaris_(operating_system))
 In 1992 or so, I did a lot of work on Solaris on a [Sun ELC](http://john.ccac.rwth-aachen.de:8000/alf/sparc_elc/). This was my first real, "day job" exposure to a *nix operating system. I first ran Mosaic on a Sun ELC. Essentially:
