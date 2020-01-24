@@ -4,4 +4,4 @@ The Professional Association for SQL Server is a fabulous resource for anyone wh
 
 My local branch ([PSSUG](https://pssug.org/)) is based in Malvern, PA. I attend most of the [SQL Saturdays](https://sqlsaturday.com/) run by PSSUG.
 
-I occasionally attend the PASS branch (DESSUG) down in Wilmingtown, DE.
+I used to attend many of the PASS branch (DESSUG) down in Wilmingtown, DE, but they seem to have lost their meeting space.
