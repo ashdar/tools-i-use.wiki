@@ -6,7 +6,7 @@ I've dabbled in C#, VBA, Google SpreadSheets' function language and probably a f
 
 Lately, I find myself being pulled into FoxPro. Anything to help a client...
 
-If I had to pick a new language to learn today, it would probably be R, followed by C# or Python. (If I had to pick a new RDBMS to learn today, it would be PostgreSQL, followed by MariaDB. Oracle is just to dang expensive.)
+If I had to pick a new language to learn today, it would probably be R, followed by C# or Python. (If I had to pick a new RDBMS to learn today, it would be PostgreSQL, followed by MariaDB. Oracle is just too dang expensive.)
 
 The language I have to keep relearning is "Regular Expressions". I was first exposed to regular expressions when I used vi as one of my two main editors in the early 1990s. I learn just enough of it to get through my current problem, then don't use it for six months and then have to re-learn it to get through another problem. 
 
@@ -25,10 +25,10 @@ If you back farther than ten years, in no particular order, I've done significan
 * Informix (which is a "SQL data language" like Transact SQL or PL/SQL and a 4GL that can build a UI)
 * Lotus 1-2-3
 
-Some other things that I dabbled in, possibly for an afternoon:
-COBOL
-PL/1
-DB/2
-ALGOL
-JCL
-FORTRAN/77
+Some other languages that I dabbled in, possibly for an afternoon or as an intern in the 1980s:
+* COBOL
+* PL/1
+* DB/2
+* ALGOL
+* JCL
+* FORTRAN/77
