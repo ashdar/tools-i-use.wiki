@@ -6,7 +6,22 @@ If you fear Microsoft, you are probably using GitLab.
 
 # [Azure DevOps](https://www.visualstudioonline.com)
 Also Known As: TFS Online and Visual Studio Online. 
-I still have a project or two that I can't open-source stored there. 
+I still have a project or two stored there. 
 
 # [Subversion](https://subversion.apache.org/)
 This was a fairly popular thing, before git took off. In the mid-to-late 2000s, I ran my own Subversion server sitting on top of Apache on a Sun Ultra 10 running linux. Eventually, I moved that to a hosted Subversion solution. I migrated all of my private repositories from Subversion to TFSOnline several years ago.
+
+# VCS
+I had a little exposure to this, back around 2000.
+
+# [ClearCase](https://en.wikipedia.org/wiki/Rational_ClearCase)
+I had a little exposure to this, back in the 1990s.
+
+# (SCCS)[https://en.wikipedia.org/wiki/Source_Code_Control_System]
+This was a tool I used on a Sun Workstation in the early 1990s.
+
+# Polytron Version Control System (PVCS)[https://en.wikipedia.org/wiki/PVCS]
+IIRC, this was based on RCS or SCCS. It ran on MS-DOS. 
+
+# Panvalet
+I barely remember this, it ran on a IBM mainframe that I worked on in 1985.
