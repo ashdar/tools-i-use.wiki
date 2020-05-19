@@ -25,6 +25,10 @@ If you back farther than ten years, in no particular order, I've done significan
 * Informix (which is a "SQL data language" like Transact SQL or PL/SQL and a 4GL that can build a UI)
 * Lotus 1-2-3
 
+I took a Java course back around 2003. I never did anything with it, and the state-of-the-art in Java programming has moved on.
+
+I took a Python course in 2020. In fact, I'm still working through it. It's very interesting to see things that PowerShell borrowed from Python and how the languages are the same and different.
+
 Some other languages that I dabbled in, possibly for an afternoon or as an intern in the 1980s:
 * COBOL
 * PL/1
