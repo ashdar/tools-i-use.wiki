@@ -25,7 +25,7 @@ The modern take is that I should abandon SSMS and move to Azure Data Studio, but
 
 I still fumble around with ADS and ADS seems buggier. So, I cling to SSMS.
 
-# git
+## git
 While it's nearly all-[git](https://en.wikipedia.org/wiki/Git)-all-the-time now, I've used TFS (on-premise and on-line, back when TFS was version control, bug tracking, feature requests, workflow management and so forth), subversion, Visual Source Safe (which was the pits) and a few others version control systems. 
 
 I have some experience with the git-flavored API of TFS, GitHub and GitLab.
