@@ -4,11 +4,13 @@ The only languages that I have done significant work with in the last ten years 
 
 I've dabbled in C#, VBA, Google SpreadSheets' function language and probably a few other things that I've forgotten about. 
 
+I took a Python class through Udemy in 2020.
+
 Lately, I find myself being pulled into FoxPro. Anything to help a client...
 
 If I had to pick a new language to learn today, it would probably be R, followed by C# or Python. (If I had to pick a new RDBMS to learn today, it would be PostgreSQL, followed by MariaDB. Oracle is just too dang expensive.)
 
-The language I have to keep relearning is "Regular Expressions". I was first exposed to regular expressions when I used vi as one of my two main editors in the early 1990s. I learn just enough of it to get through my current problem, then don't use it for six months and then have to re-learn it to get through another problem. 
+The language I have to keep relearning is "Regular Expressions". I was first exposed to regular expressions when I used vi as one of my two main editors in the early 1990s. I learn just enough of it to get through my current problem, then don't use it for six months and then have to re-learn it to get through another problem. I did spend some time re-learning regex, again, during a Python class I took in 2020.
 
 If you back farther than ten years, in no particular order, I've done significant work with:
 * Hewlett Packard's Rocky Mountain Basic
@@ -23,11 +25,11 @@ If you back farther than ten years, in no particular order, I've done significan
 * Borland Turbo C (mainly the debugger, of course)
 * PL/SQL
 * Informix (which is a "SQL data language" like Transact SQL or PL/SQL and a 4GL that can build a UI)
-* Lotus 1-2-3
+* Lotus 1-2-3 (which is mostly a macro language)
 
 I took a Java course back around 2003. I never did anything with it, and the state-of-the-art in Java programming has moved on.
 
-I took a Python course in 2020. In fact, I'm still working through it. It's very interesting to see things that PowerShell borrowed from Python and how the languages are the same and different.
+I took a Python course in 2020, through Udemy. It's very interesting to see things that PowerShell borrowed from Python and how the languages are the same and different.
 
 Some other languages that I dabbled in, possibly for an afternoon or as an intern in the 1980s:
 * COBOL
