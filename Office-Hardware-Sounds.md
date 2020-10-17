@@ -4,7 +4,8 @@ I picked this up via eBay
 ## KEF model 101 bookshelf speakers 
 I picked these up at an estate sale
 
-## Energy EXL-S8 Powered Subwoofer 
-I picked this up via Craigslist
+## Bowers & Wilkins Subwoofer
+This is (mainly) much better than the Energy EXL-S8 was.
 
-I was underwhelmed by the EXL-S8 until I spent an hour flattening out the response curve of the system using a sweep generator website and a spectrum analyzer app on my phone. 
+## Energy EXL-S8 Powered Subwoofer (retired)
+I picked this up via Craigslist. I was underwhelmed by the EXL-S8 until I spent an hour flattening out the response curve of the system using a sweep generator website and a spectrum analyzer app on my phone. 
