@@ -6,10 +6,16 @@ Before that, I used the Microsoft "Professional Development System". IIRC, PDS p
 I also fiddled with Borland's [Turbo C](https://en.wikipedia.org/wiki/Borland_Turbo_C) in the early nineties. 
 
 # SQL Server Data Tools (SSDT)
-SSDT is an extension for Visual Studio that supports SQL Server database, SSRS, SSIS and SSAS development. It is excellent, but enormous and confusing, for SQL Server database development.
+For the work I do, SSDT is practically a requirement. 
+
+SSDT is an extension for Visual Studio that supports SQL Server database, SSRS, SSIS and SSAS development. 
+
+It is excellent, but enormous and confusing, for SQL Server database development.
 
 # Visual Studio Code (VS Code)
 I use Visual Studio Code mainly for PowerShell programming. I have tinkered with using it for some SQL programming. I am starting to use it's cousin, Azure Data Studio, for SQL Script programming (as opposed to database programming, which I use Visual Studio with SSDT for.)
+
+I also used VS Code when I was taking a Python class in mid-2020.
 
 # SQL Server Management Studio (SSMS)
 I've been using [SSMS](https://en.wikipedia.org/wiki/SQL_Server_Management_Studio) since it was released. Before that, I used "Query Analyzer" and "SQL Enterprise Manager", which would have been in the SQL Server 2000 (and prior) era. 
