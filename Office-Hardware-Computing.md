@@ -1,12 +1,15 @@
 # Computers
+* A [Dell](https://www.dell.com) Latitude 7410
+This is my main rig. I've been using it since early in 2021. I am not stoked about it. The coating is flaking off of the keys, which is something I have not seen before, even on keyboards that I've used for decades. The fan kicks in when the RAM utilization goes over 50%. The touchpad feels weird. It's pretty much not upgradeable. It is a 2-in-1, with a 360 degree hinge. I don't use that as much as I thought I would. I do like the USB-C/Thunderbolt and the battery life can be great. I intend to stumble along with it until 2022, when I hope that computer pricing will become more reasonable again.
+
 * A [Dell](https://www.dell.com) Latitude E7450
-This is my main rig, and has been since 2017. I have a docking port that easily connects the laptop to two Dell UltraSharp monitors.
-I was very big on ThinkPads, but i don't feel that the value proposition make sense anymore.
+This was my main rig, and has been since 2017. I have a docking port that easily connects the laptop to two Dell UltraSharp monitors.
+I was very big on ThinkPads, but I don't feel that the value proposition make sense anymore. I had to stop using it because the battery was swelling, some of the keys had stopped working and it was starting to feel sluggish on a lot of tasks.
 
 * A [Dell](https://www.dell.com) PowerEdge T130 with a E3-1220 V5 and 64 GB of RAM, with Hyper-V, for a lab server.
 
 * A Gigabyte Brix, model GB-BXI5H-4200 for whatnot.
-This was my main rig for about three years but, after a couple of years of it being my spare computer, I put it into semi-retirement in early 2019.
+This was my main rig for about three years but, after a couple of years of it being my spare computer, I put it into semi-retirement in early 2019. I liked the form factor and it was fast enough for most things.
 
 * A Core2Duo desktop, that I assembled with an Intel motherboard and a Silverstone case.
 This was my main rig for about three years. It now resides in the basement, wrapped in plastic.
