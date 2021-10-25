@@ -35,17 +35,27 @@ I still use [WinMerge](https://winmerge.org/?lang=en) for some things.
 I've also used KDiff, from back in the days when I ran KDE on one of my main rigs. KDiff has (had?) a Windows port.
 
 # Other, older editors that I have used
-## vi
-[vi](https://en.wikipedia.org/wiki/Vi) over emacs. Forever.
+## [vi](https://en.wikipedia.org/wiki/Vi) 
+vi over emacs. Forever.
 
-I guess that it's actually vim, these days. I used vi _a lot_ in the early- to mid-1990s.
+I guess that it's actually vim these days. I used vi _a lot_ in the early- to mid-1990s.
 
 I first used vi back around 1991, when I did a fair amount of editing on a [Sun Sparc-ELC](http://john.ccac.rwth-aachen.de:8000/alf/sparc_elc/). It's been my go-to editor for linux stuff ever since. I also used vi when I was tinkering with cygwin on windows and I use with with WSL as well. I have a few linux VMs around my lab, and I use it there as well.
 
-## The also-rans:
-* [Notepad++](https://en.wikipedia.org/wiki/Notepad%2B%2B), which I used pretty frequently, back around 2010. I find that it is widely used, even among clients that aren't programmer- or even IT-oriented. I prefer VSCode nowadays, but the follow-me macro facilyt in Notepad++ is very handy.
-* [CodeWright](https://en.wikipedia.org/wiki/CodeWright) was a Windows-based editor, popular in the early nineties. I would switch back and forth between CodeWright and Visual Studio (which was a new replacement for the DOS-based "Professional Development System").
-* [Brief](https://en.wikipedia.org/wiki/Brief_(text_editor)) was a DOS-based editor, popular in the late eighties and early nineties.
-* [TextPad](https://en.wikipedia.org/wiki/TextPad), was an editor I remember using, but I don't remember what projects I used it on. I remember the icon and I remember the "clip library". IIRC, I used to run it off of a floppy. It seems that they still sell TextPad, it's available for download and the latest version is from April, 2020. It's hard to fathom spending much money on a closed-source editor these days.
-* [Programmer's File Editor (PFE)](https://en.wikipedia.org/wiki/Programmer%27s_File_Editor), which I remember using but not why, where or when I used it. I remember the PFE logo and the application icon, which reminded me of the old TextEdit icon on my eighties-era Macintoshes. The [web site](https://www.lancaster.ac.uk/~steveb/cpaap/pfe/) is very mid-nineties-it claims to be written with Word 97.
-* [QEdit](https://en.wikipedia.org/wiki/The_SemWare_Editor) was a very quick, simple shareware editor I used back around 1990 or 1992 on my personal computer. IIRC, it ran from a COM file. It would start up faster than I could get my finger off of the "enter" key after starting it at a DOS command line on my Northgate 386/33.
+## [Notepad++](https://en.wikipedia.org/wiki/Notepad%2B%2B)
+I used Notepad++ pretty frequently, back around 2010. I find that it is widely used, even among clients that aren't programmer- or even IT-oriented. I prefer VSCode nowadays, but the follow-me macro facilyt in Notepad++ is very handy.
+
+## [CodeWright](https://en.wikipedia.org/wiki/CodeWright) 
+CodeWright was a Windows-based programmer's editor, popular in the early nineties. I would switch back and forth between CodeWright and Visual Studio (which was a new replacement for the DOS-based "Professional Development System").
+
+## [Brief](https://en.wikipedia.org/wiki/Brief_(text_editor)) 
+Brief was a DOS-based editor, popular in the late eighties and early nineties.
+
+## [TextPad](https://en.wikipedia.org/wiki/TextPad)
+TextPad was an editor I remember using, but I don't remember what projects I used it on. I remember the icon and I remember the "clip library". IIRC, I used to run it off of a floppy. It seems that they still sell TextPad, it's available for download and the latest version is from April, 2020. It's hard to fathom spending much money on a closed-source editor these days.
+
+## [Programmer's File Editor (PFE)](https://en.wikipedia.org/wiki/Programmer%27s_File_Editor)
+I remember using PFE but not why, where or when I used it. I remember the PFE logo and the application icon, which reminded me of the old TextEdit icon on my eighties-era Macintoshes. The [web site](https://www.lancaster.ac.uk/~steveb/cpaap/pfe/) is very mid-nineties-it claims to be written with Word 97.
+
+## [QEdit](https://en.wikipedia.org/wiki/The_SemWare_Editor) 
+QEdit was a very quick, simple shareware editor I used back around 1990 or 1992 on my personal computer. IIRC, it ran from a COM file. It would start up faster than I could get my finger off of the "enter" key after starting it at a DOS command line on my Northgate 386/33.
