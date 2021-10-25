@@ -1,6 +1,6 @@
 Welcome to the tools-i-use wiki!
 
-This is a curated list of tools that I use or have used. I use some of these things every day, some I only tinker with and a few were heavily used, at one time but are now just historical footnotes.
+This is a curated list of tools that I use or have used. I use some of these things every day, I only tinker with others and a few others were heavily used at one time but are now just historical footnotes/curiosities.
 
 
 [[Organizations|Organizations]]
