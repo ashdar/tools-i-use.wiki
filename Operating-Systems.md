@@ -1,4 +1,7 @@
 # Current Operating Systems
+## [Windows 11](https://www.microsoft.com/en-us/windows)
+Not yet, but maybe soon. My new-ish laptop can run Windows 11 with few limitations and Microsoft is offering me a free upgrade.
+
 ## [Windows 10](https://www.microsoft.com/en-us/windows)
 I run Windows 10 on most of my client computers and so do my clients.
 
