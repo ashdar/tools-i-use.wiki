@@ -5,6 +5,6 @@ Some Items that I'd like more of a chance to use:
 * mongo, cassandra or other document store database
 * Azure or AWS
 * Power BI, R and Python
-* Some of the more recent developments in Tranact-SQL, like windowing functions, the graph database API.
+* Some of the more recent developments in Transact-SQL, like windowing functions and the graph database API
 * SQL Server on linux
-* Test suites like tSQLt or maybe even Selenium
+* Test suites like tSQLt and Selenium
