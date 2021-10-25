@@ -13,13 +13,13 @@ I have used Excel since the early 1990s, maybe a little earlier. In the mid-1980
 I have used this since the 1980s, when I used Word for Macintosh and Word for DOS. 
 
 * Microsoft's Office 365
-I find myself using more oand more of O365, including the web version of Outlook and OneDrive, OneNote, SharePoint, Planner and ToDo.
+I find myself using more and more of O365, including the web version of Outlook and OneDrive, OneNote, SharePoint, Planner and ToDo.
 
 * [Confluence](https://www.atlassian.com/software/confluence)
-I am barely beyond "neophyte" when it comes to Confluence.
+I have been using Confluence for over two years and I'm OK with it.
 
 * [Jira](https://www.atlassian.com/software/jira)
-With over a year of low-intensity Jira use, I am comfortable with it.
+I have been using Jira for over two years and I have grown comfortable with it.
 
 * [Trello](https://www.trello.com)
 Trello is OK for small things. It feels more restrictive than Jira.
