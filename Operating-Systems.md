@@ -1,9 +1,9 @@
 # Current Operating Systems
 ## [Windows 11](https://www.microsoft.com/en-us/windows)
-Not yet, but maybe soon. My new-ish laptop can run Windows 11 with few limitations and Microsoft is offering me a free upgrade.
+Starting in the Fall of 2023, I am running Windows 11 on my daily driver and my backup laptop.
 
 ## [Windows 10](https://www.microsoft.com/en-us/windows)
-I run Windows 10 on most of my client computers and so do my clients.
+I ran Windows 10 for years and I still run a VM with Windows 10.
 
 ## [Windows 7](https://www.microsoft.com/en-us/windows)
 I retired my last Windows 7 workstation in the fall of 2019. Windows 7 was a good release. I used it practically every day since it was released.
