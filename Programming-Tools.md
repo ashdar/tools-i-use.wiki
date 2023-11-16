@@ -13,6 +13,10 @@ SSDT is an extension for Visual Studio that supports SQL Server database, SSRS, 
 
 It is excellent, but enormous and confusing, for SQL Server database development.
 
+
+## Azure Data Studio (ADS)
+It's still not a total replacement for SSDT, but it is a better editor.
+
 ## Visual Studio Code (VS Code)
 I use Visual Studio Code mainly for PowerShell programming. I have tinkered with using it for some SQL programming. I am starting to use it's cousin, Azure Data Studio, for SQL Script programming (as opposed to database programming, which I use Visual Studio with SSDT for.)
 
@@ -40,7 +44,7 @@ vi over emacs. Forever.
 
 I guess that it's actually vim these days. I used vi _a lot_ in the early- to mid-1990s.
 
-I first used vi back around 1991, when I did a fair amount of editing on a [Sun Sparc-ELC](http://john.ccac.rwth-aachen.de:8000/alf/sparc_elc/). It's been my go-to editor for linux stuff ever since. I also used vi when I was tinkering with cygwin on windows and I use with with WSL as well. I have a few linux VMs around my lab, and I use it there as well.
+I first used vi back around 1991, when I did a fair amount of editing on a [Sun Sparc-ELC](http://john.ccac.rwth-aachen.de:8000/alf/sparc_elc/). It's been my go-to editor for Linux stuff ever since. I also used vi when I was tinkering with cygwin on windows and I use with with WSL as well. I have a few Linux VMs around my lab, and I use it there as well.
 
 ## [Notepad++](https://en.wikipedia.org/wiki/Notepad%2B%2B)
 I used Notepad++ pretty frequently, back around 2010. I find that it is widely used, even among clients that aren't programmer- or even IT-oriented. I prefer VSCode nowadays, but the follow-me macro facilyt in Notepad++ is very handy.
