@@ -3,11 +3,11 @@
 GitHub revolutionized online software projects. You are soaking in it right now. GitHub was purchased by Microsoft in 2018.
 
 ## [GitLab](https://www.gitlab.com)
-If you fear Microsoft, you are probably using GitLab. I have one client that uses this.
+If you fear Microsoft, you are probably using GitLab.
 
 ## [Azure DevOps](https://www.visualstudioonline.com)
 Also Known As: TFS Online and Visual Studio Online. 
-I'm not drawing any distinction here between the self-hosted TFS (and it's decendants) and Microsoft's online offering.
+I'm not drawing any distinction here between the self-hosted TFS (and it's descendants) and Microsoft's online offering.
 
 I still have a few private projects, sitting in Azure DevOps. Even so, I use the git API, not the older TFS API.
 
