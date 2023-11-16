@@ -11,11 +11,12 @@ I'm not drawing any distinction here between the self-hosted TFS (and it's decen
 
 I still have a few private projects, sitting in Azure DevOps. Even so, I use the git API, not the older TFS API.
 
-I do have one client using the TFS API, but they have a very old, very large project and they don't want to spend the effort to migrate.
-
 # Previously In Use
 ## [Visual Source Safe (VSS)](https://en.wikipedia.org/wiki/Microsoft_Visual_SourceSafe)
 I spent a lot of time with this, from 1999 to about 2005.
+
+## TFS
+This was Microsoft's version control system before then moved everything to git.
 
 ## [Subversion](https://subversion.apache.org/)
 This was a fairly popular thing, before git took off. In the mid-to-late 2000s, I ran my own Subversion server sitting on top of Apache on a Sun Ultra 10 running Linux. Eventually, I moved that to a hosted Subversion solution. I migrated all of my private repositories from Subversion to TFS Online several years ago.
