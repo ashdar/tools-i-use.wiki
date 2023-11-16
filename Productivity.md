@@ -6,6 +6,10 @@ Yes, the name implies that it's a grocery list application. It did start out as 
 * [Microsoft's OneNote](http://onenote.com)
 I have used OneNote since 2003. Of all of the tools in the Microsoft Office Suite, the one I've never been able to give up for very long is OneNote.
 
+
+* Microsoft's Planner
+The world is awash in Kanban now. Over the last two years, I've spent a lot of time in Planner-not as much as Jira.
+
 * Microsoft's Excel
 I have used Excel since the early 1990s, maybe a little earlier. In the mid-1980s, before Excel, I used Excel's predecessor - MultiPlan. This ran on Apple Macintoshes and BTOS/CTOS machine, and possibly a few other things.
 
