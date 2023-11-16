@@ -1,9 +1,12 @@
 # Computers
+* A [Lenovo](https://www.lenov.com) ThinkPad T14s
+I acquired a new daily driver in the Fall over 2023. AMD processor, 64 GB of RAM and a great keyboard. It's even got an Ethernet port.
+
 * A [Dell](https://www.dell.com) Latitude 7410
-This is my main rig. I've been using it since early in 2021. I am not stoked about it. The coating is flaking off of the keys, which is something I have not seen before, even on keyboards that I've used for decades. The fan kicks in when the RAM utilization goes over 50%. The touchpad feels weird. It's pretty much not upgradeable. It is a 2-in-1, with a 360 degree hinge. I don't use that as much as I thought I would. I do like the USB-C/Thunderbolt and the battery life can be great. I intend to stumble along with it until 2022, when I hope that computer pricing will become more reasonable again.
+This was my main rig for nearly 3 years. I was never stoked about it. The coating is flaking off of the keys, which is something I have not seen before, even on keyboards that I've used for decades. The fan kicks in when the RAM utilization goes over 50%. The touchpad feels weird. It's pretty much not upgradeable. It is a 2-in-1, with a 360 degree hinge. I don't use that as much as I thought I would. Towards the end of the three years, I was only getting about 2 hours out of the battery. I do like the USB-C/Thunderbolt and the battery life can be great. 
 
 * A [Dell](https://www.dell.com) Latitude E7450
-This was my main rig, and has been since 2017. I have a docking port that easily connects the laptop to two Dell UltraSharp monitors.
+This was my main rig for about 3 years. I have a docking port that easily connects the laptop to two Dell UltraSharp monitors.
 I was very big on ThinkPads, but I don't feel that the value proposition make sense anymore. I had to stop using it because the battery was swelling, some of the keys had stopped working and it was starting to feel sluggish on a lot of tasks.
 
 * A [Dell](https://www.dell.com) PowerEdge T130 with a E3-1220 V5 and 64 GB of RAM, with Hyper-V, for a lab server.
