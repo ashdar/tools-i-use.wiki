@@ -3,17 +3,17 @@
 GitHub revolutionized online software projects. You are soaking in it right now. GitHub was purchased by Microsoft in 2018.
 
 ## [GitLab](https://www.gitlab.com)
-If you fear Microsoft, you are probably using GitLab.
+If you fear Microsoft, you are probably using GitLab. I had a client that used GitLab, but we/they migrated to Azure in 2024.
 
 ## [Azure DevOps](https://www.visualstudioonline.com)
-Also Known As: TFS Online and Visual Studio Online. 
+Also Known As: "TFS Online" and "Visual Studio Online". 
 I'm not drawing any distinction here between the self-hosted TFS (and it's descendants) and Microsoft's online offering.
 
-I still have a few private projects, sitting in Azure DevOps. Even so, I use the git API, not the older TFS API.
+I still have a few private projects, sitting in Azure DevOps. Even so, I use the git API, not the older TFS API. 
 
 # Previously In Use
 ## [Visual Source Safe (VSS)](https://en.wikipedia.org/wiki/Microsoft_Visual_SourceSafe)
-I spent a lot of time with this, from 1999 to about 2005.
+I spent a lot of time with this, from 1999 to about 2005. That included running it on Macs.
 
 ## TFS
 This was Microsoft's version control system before then moved everything to git.
@@ -25,13 +25,13 @@ This was a fairly popular thing, before git took off. In the mid-to-late 2000s, 
 I had a little exposure to this, back around 2000.
 
 ## [ClearCase](https://en.wikipedia.org/wiki/Rational_ClearCase)
-I had a little exposure to this, back in the 1990s.
+I had a little exposure to this, back in the early 1990s.
 
 ## [SCCS](https://en.wikipedia.org/wiki/Source_Code_Control_System)
 This was a tool I used on a Sun Workstation in the early 1990s.
 
 ## Polytron Version Control System [PVCS](https://en.wikipedia.org/wiki/PVCS)
-IIRC, this was based on RCS or SCCS. It ran on MS-DOS. 
+IIRC, this was based on RCS or SCCS. I used it on MS-DOS 3.3, on a Novell Netware network.
 
 ## Panvalet
-I barely remember this, it ran on a IBM mainframe that I worked on in 1985. My experience with it does mean that I've been using version control systems for over 3 decades. That has to be worth something, right?
+I barely remember this, it ran on a IBM mainframe that I worked with in 1985, as an intern. My experience with it does mean that I've been using version control systems for over 3 decades. That has to be worth something, right?
