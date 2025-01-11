@@ -1,0 +1,1 @@
+I've been dabbling with C# since mid 2023. I am OK with it, but if I need to do something quickly I still reach for PowerShell.
