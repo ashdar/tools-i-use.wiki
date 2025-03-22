@@ -19,6 +19,6 @@ This is a curated list of tools that I use or have used. I use some of these thi
 
 [[Programming Languages|Programming Languages]]
 
-[[Other|Other]]
+[[Package Managers|Package Managers]]
 
 [[Tools I would like to use|Tools I would like to use]]
