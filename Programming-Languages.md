@@ -3,15 +3,11 @@ The only languages that I have done significant work with in the last ten years 
 * [[Transact SQL|Transact SQL]]
 * [[C#]]
 
-I've dabbled in VBA, Google SpreadSheets' function language and probably a few other things that I've forgotten about. 
+If I had to pick a new (to me) language to learn today, it would probably be Rust, Go or R. 
 
-I took a Python class through Udemy in 2020.
+If I had to pick a new RDBMS to learn today, it would be PostgreSQL, followed by MariaDB. Oracle is just too expensive for regular folks.
 
-Lately, I find myself being pulled into FoxPro. Anything to help a client...
-
-If I had to pick a new language to learn today, it would probably be R, followed by C# or Python. (If I had to pick a new RDBMS to learn today, it would be PostgreSQL, followed by MariaDB. Oracle is just too dang expensive.)
-
-The language I have to keep relearning is "Regular Expressions". I was first exposed to regular expressions when I used vi as one of my two main editors in the early 1990s. I learn just enough of it to get through my current problem, then don't use it for six months and then have to re-learn it to get through another problem. I did spend some time re-learning regex, again, during a Python class I took in 2020.
+The language I have to keep relearning is "Regular Expressions". I was first exposed to regular expressions when I used vi as one of my main editors in the early 1990s. I learn just enough of RegEx to get through my current problem, then don't use it for six months and then have to re-learn it to get through another problem. 
 
 If you back farther than ten years, in no particular order, I've done significant work with:
 * Hewlett Packard's Rocky Mountain Basic
@@ -22,11 +18,14 @@ If you back farther than ten years, in no particular order, I've done significan
 * Microsoft QuickC
 * VBScript (via Windows Scripting Host)
 * VBA (through Microsoft's Access database product)
+* "PC-Basic". On a Compaq "Portable" from the mid-1980s".
 * Java (I actually took a class at a community college)
 * Borland Turbo C (mainly the debugger, of course)
 * Oracle's PL/SQL
 * Informix (which is a "SQL data language" like Transact SQL or PL/SQL and a 4GL that can build a UI)
 * Lotus 1-2-3 (which is mostly a macro language)
+
+I've dabbled in Google SpreadSheets' function language, FoxPro (anything to help a client) and probably a few other things that I've forgotten about. 
 
 I took a Java course back around 2003. I never did anything with it, and the state-of-the-art in Java programming has moved on.
 
