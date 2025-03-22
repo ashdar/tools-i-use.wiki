@@ -2,16 +2,18 @@
 ## [GitHub](https://www.github.com)
 GitHub revolutionized online software projects. You are soaking in it right now. GitHub was purchased by Microsoft in 2018.
 
-## [GitLab](https://www.gitlab.com)
-If you fear Microsoft, you are probably using GitLab. I had a client that used GitLab, but we/they migrated to Azure in 2024.
-
 ## [Azure DevOps](https://www.visualstudioonline.com)
 Also Known As: "TFS Online" and "Visual Studio Online". 
 I'm not drawing any distinction here between the self-hosted TFS (and it's descendants) and Microsoft's online offering.
 
-I still have a few private projects, sitting in Azure DevOps. Even so, I use the git API, not the older TFS API. 
+I still have a few private projects sitting in Azure DevOps, but in a "git format". I don't think that Microsoft supports the old 
+"TFS" projects anymore.
 
 # Previously In Use
+
+## [GitLab](https://www.gitlab.com)
+If you fear Microsoft, you are probably using GitLab. I had a client that used GitLab, but we/they migrated to Azure in 2024.
+
 ## [Visual Source Safe (VSS)](https://en.wikipedia.org/wiki/Microsoft_Visual_SourceSafe)
 I spent a lot of time with this, from 1999 to about 2005. That included running it on Macs.
 
@@ -33,5 +35,5 @@ This was a tool I used on a Sun Workstation in the early 1990s.
 ## Polytron Version Control System [PVCS](https://en.wikipedia.org/wiki/PVCS)
 IIRC, this was based on RCS or SCCS. I used it on MS-DOS 3.3, on a Novell Netware network.
 
-## Panvalet
-I barely remember this, it ran on a IBM mainframe that I worked with in 1985, as an intern. My experience with it does mean that I've been using version control systems for over 3 decades. That has to be worth something, right?
+## [Panvalet](https://en.wikipedia.org/wiki/Panvalet)
+I barely remember this product, it ran on a IBM mainframe that I worked with in 1985, as an intern. My experience with it does mean that I've been using version control systems for over 4 decades. That has to be worth something, right?
