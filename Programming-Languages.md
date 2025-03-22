@@ -24,13 +24,15 @@ If you back farther than ten years, in no particular order, I've done significan
 * VBA (through Microsoft's Access database product)
 * Java (I actually took a class at a community college)
 * Borland Turbo C (mainly the debugger, of course)
-* PL/SQL
+* Oracle's PL/SQL
 * Informix (which is a "SQL data language" like Transact SQL or PL/SQL and a 4GL that can build a UI)
 * Lotus 1-2-3 (which is mostly a macro language)
 
 I took a Java course back around 2003. I never did anything with it, and the state-of-the-art in Java programming has moved on.
 
 I took a Python course in 2020, through Udemy. It's very interesting to see things that PowerShell borrowed from Python and how the languages are the same and different.
+
+I think trying an entirely new (to me) language, like Go or Rust, would be fun.
 
 Some other languages that I dabbled in, possibly for an afternoon or as an intern in the 1980s:
 * COBOL
