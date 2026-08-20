@@ -21,4 +21,6 @@ This is a curated list of tools that I use or have used. I use some of these thi
 
 [[Package Managers|Package Managers]]
 
+[[AI Tools|AI Tools]]
+
 [[Tools I would like to use|Tools I would like to use]]
