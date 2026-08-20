@@ -3,7 +3,7 @@
 Starting in the Fall of 2023, I am running Windows 11 on my daily driver and my backup laptop.
 
 ## [Windows 10](https://www.microsoft.com/en-us/windows)
-I ran Windows 10 for years and I still run a VM with Windows 10.
+I retired my last Windows 10 VM in 2025. Windows 10 was good release.
 
 ## [Windows 7](https://www.microsoft.com/en-us/windows)
 I retired my last Windows 7 workstation in the fall of 2019. Windows 7 was a good release. I used it practically every day since it was released.
@@ -15,13 +15,13 @@ In the mid-2000s, I used debian on my personal rigs for a couple of years. When 
 The controller software for the WAP in my home office runs in a virtual machine on Debian.
 
 ## [ubuntu](https://www.ubuntu.org) on bare metal
-I used ubuntu on a personal laptop for a year or so. I have a ubuntu VM that I tinker with.
+I have Kubuntu installed on a personal laptop and a Proxmox VM. Mostly, this is for tinkering. It does prove that I can run Visual Studio Code and PowerShell on non-Microsoft hardware.
 
 ## [Ubuntu on Windows](https://ubuntu.com/wsl)
 This is also known as the Windows Subsystem for Linux, or WSL. I have been tinkering with this more than I have been using it for "real work". I am looking forward to when it supports running actual X applications, which seems like it could happen before the end of 2021.
 
 ## [Azure](https://azure.microsoft.com)
-I'm really just starting out with Azure. I think that this is the future for many, many organizations.
+I've never worked with an organization that let me "loose" in Azure. I don't have much use for it for my business or personally. It's not really an OS, it's more of an environment.
 
 ## [Google Cloud Shell](https://cloud.google.com/shell)
 I tinkered with this, but they seem to have dropped a lot of older accounts when they moved away from "free". It was handy to ping my home network from outside of the perimeter and this is cheaper than a VPS.
